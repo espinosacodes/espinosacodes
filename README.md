@@ -50,17 +50,17 @@
 
 <div align="center">
 
-> *"A language that doesn't affect the way you think about programming is not worth knowing."*
-> — **Alan Perlis**
+> *"The most important property of a program is whether it accomplishes the intention of its user."*
+> — **C.A.R. Hoare**
 
 </div>
 
 | | |
 |---|---|
-| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░` 92.5% of 2026 |
-| **Today's Tip** | Use branch protection rules. Your `main` branch is sacred. |
-| **Language to Explore** | ![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white) |
-| **Last Updated** | December 04, 2026 14:15 UTC |
+| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 92.8% of 2026 |
+| **Today's Tip** | Embrace the terminal. GUIs come and go, the CLI is forever. |
+| **Language to Explore** | ![Scala](https://img.shields.io/badge/Scala-DC322F?style=flat-square&logo=scala&logoColor=white) |
+| **Last Updated** | December 05, 2026 15:07 UTC |
 <!-- DAILY-UPDATE:END -->
 
 ---
