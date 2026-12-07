@@ -50,17 +50,17 @@
 
 <div align="center">
 
-> *"Deleted code is debugged code."*
-> — **Jeff Sickel**
+> *"Talk is cheap. Show me the code."*
+> — **Linus Torvalds**
 
 </div>
 
 | | |
 |---|---|
-| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 93.0% of 2026 |
-| **Today's Tip** | Refactor continuously. Technical debt grows with compound interest. |
-| **Language to Explore** | ![Haskell](https://img.shields.io/badge/Haskell-5D4F85?style=flat-square&logo=haskell&logoColor=white) |
-| **Last Updated** | December 06, 2026 15:08 UTC |
+| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 93.4% of 2026 |
+| **Today's Tip** | Use `git stash` to save uncommitted changes before switching branches. |
+| **Language to Explore** | ![Elixir](https://img.shields.io/badge/Elixir-4B275F?style=flat-square&logo=elixir&logoColor=white) |
+| **Last Updated** | December 07, 2026 18:19 UTC |
 <!-- DAILY-UPDATE:END -->
 
 ---
