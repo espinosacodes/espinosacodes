@@ -50,17 +50,17 @@
 
 <div align="center">
 
-> *"Experience is the name everyone gives to their mistakes."*
-> — **Oscar Wilde**
+> *"In order to be irreplaceable, one must always be different."*
+> — **Coco Chanel**
 
 </div>
 
 | | |
 |---|---|
-| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 95.8% of 2026 |
-| **Today's Tip** | Contribute to open source. Start with documentation fixes. |
-| **Language to Explore** | ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c++&logoColor=white) |
-| **Last Updated** | December 16, 2026 16:38 UTC |
+| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 96.0% of 2026 |
+| **Today's Tip** | Use `tmux` or `screen` for persistent terminal sessions on remote servers. |
+| **Language to Explore** | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) |
+| **Last Updated** | December 17, 2026 12:16 UTC |
 <!-- DAILY-UPDATE:END -->
 
 ---
