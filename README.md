@@ -50,17 +50,17 @@
 
 <div align="center">
 
-> *"In order to be irreplaceable, one must always be different."*
-> — **Coco Chanel**
+> *"Java is to JavaScript what car is to carpet."*
+> — **Chris Heilmann**
 
 </div>
 
 | | |
 |---|---|
-| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 96.0% of 2026 |
-| **Today's Tip** | Use `tmux` or `screen` for persistent terminal sessions on remote servers. |
-| **Language to Explore** | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) |
-| **Last Updated** | December 17, 2026 12:16 UTC |
+| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 96.3% of 2026 |
+| **Today's Tip** | Master `grep`, `awk`, and `sed` - they'll save you hours. |
+| **Language to Explore** | ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white) |
+| **Last Updated** | December 18, 2026 11:55 UTC |
 <!-- DAILY-UPDATE:END -->
 
 ---
