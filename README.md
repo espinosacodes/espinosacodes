@@ -50,17 +50,17 @@
 
 <div align="center">
 
-> *"Knowledge is power."*
-> — **Francis Bacon**
+> *"It's not a bug; it's an undocumented feature."*
+> — **Anonymous**
 
 </div>
 
 | | |
 |---|---|
-| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 96.6% of 2026 |
-| **Today's Tip** | Write meaningful commit messages. Your future self is a stranger. |
-| **Language to Explore** | ![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white) |
-| **Last Updated** | December 19, 2026 11:25 UTC |
+| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 96.8% of 2026 |
+| **Today's Tip** | Use type hints in Python. They catch bugs before runtime. |
+| **Language to Explore** | ![Scala](https://img.shields.io/badge/Scala-DC322F?style=flat-square&logo=scala&logoColor=white) |
+| **Last Updated** | December 20, 2026 11:33 UTC |
 <!-- DAILY-UPDATE:END -->
 
 ---
