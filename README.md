@@ -50,17 +50,17 @@
 
 <div align="center">
 
-> *"It's not a bug; it's an undocumented feature."*
-> — **Anonymous**
+> *"Perfection is achieved not when there is nothing more to add, but when there is nothing left to take away."*
+> — **Antoine de Saint-Exupery**
 
 </div>
 
 | | |
 |---|---|
-| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 96.8% of 2026 |
-| **Today's Tip** | Use type hints in Python. They catch bugs before runtime. |
-| **Language to Explore** | ![Scala](https://img.shields.io/badge/Scala-DC322F?style=flat-square&logo=scala&logoColor=white) |
-| **Last Updated** | December 20, 2026 11:33 UTC |
+| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 97.1% of 2026 |
+| **Today's Tip** | Learn to read documentation before Stack Overflow. It's a superpower. |
+| **Language to Explore** | ![Haskell](https://img.shields.io/badge/Haskell-5D4F85?style=flat-square&logo=haskell&logoColor=white) |
+| **Last Updated** | December 21, 2026 14:05 UTC |
 <!-- DAILY-UPDATE:END -->
 
 ---
